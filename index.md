@@ -5,7 +5,6 @@ layout: homepage
 <nav class="section-nav" aria-label="Page sections">
   <a href="#research-interests">Research Interests</a>
   <a href="#publications">Publications</a>
-  <a href="#posters">Posters</a>
   <a href="#news">News</a>
 </nav>
 
@@ -18,10 +17,6 @@ In previous work, I used human neuroimaging to infer trial-by-trial task structu
 Before starting doctoral studies I earned my BA in Statistics from The University of Chicago, where I worked with Akram Bakkour on multi-attribute value learning and choice.
 
 {% include publications.md %}
-
-## Posters & Presentations {#posters}
-
-<!-- Add poster entries here when titles, coauthors, and conference details are ready. -->
 
 ## News {#news}
 
