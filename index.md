@@ -2,21 +2,30 @@
 layout: homepage
 ---
 
-## About Me
+<nav class="section-nav" aria-label="Page sections">
+  <a href="#research-interests">Research Interests</a>
+  <a href="#publications">Publications</a>
+  <a href="#posters">Posters</a>
+  <a href="#news">News</a>
+</nav>
 
-I am a third year Ph.D. candidate at Brown University's Neuroscience Graduate Program and am advised by Dr. Theresa Desrochers. My research interests include testing the alignment between measures that reflect (spiking) or are thought to approximate neural activity (local field potential, cerebral blood volume) in the animal model. This line of work aims to facilitate more productive crosstalk between systems and cognitive neuroscience. I also work on understanding what representations in fronto-striatal circuits may support de novo sequence structure learning in primates. This line of work aims to identify what multi-area representations are useful for learning ordinal structure in the environment. 
+## Research Interests {#research-interests}
 
-Before enrolling in the program, I worked with Dr. David Badre and Dr. Apoorva Bhandari on characterizing how task structure shapes the geometry of neural representations in frontal cortex in humans with fMRI. 
+I am a Ph.D. candidate in Brown University's Neuroscience Graduate Program, advised by Dr. Theresa Desrochers. My research broadly concerns how neural activity supports cognition and behavior.
 
-Even before that, I earned my BA in Statistics at the University of Chicago where I designed experiments to try to understand multi-attribute value based decision making in Dr. Akram Bakkour's lab. It is here where I first understood that we can study, understand, and perturb complex behavior.
+One line of my work tests the alignment between measures that reflect or approximate neural activity—including spiking, local field potentials, and cerebral blood volume—in animal models. This work aims to facilitate more productive connections between systems and cognitive neuroscience.
 
+I also study the representations in fronto-striatal circuits that may support de novo sequence-structure learning in primates, with the goal of identifying which multi-area representations are useful for learning ordinal structure in the environment.
 
-## News
+Previously, I worked with Dr. David Badre and Dr. Apoorva Bhandari on how task structure shapes the geometry of neural representations in human frontal cortex using fMRI. I earned a B.A. in Statistics from the University of Chicago, where I worked in Dr. Akram Bakkour's lab on multi-attribute value-based decision-making.
 
-- **[June. 2026]** I will be at the Neurobiology of Cognition Gordon Research Conference in July to present early work on how visual sequence pattern violations are reflected in neural oscillations.
-  
-- **[May. 2026]** I was awarded an internally funded spot (for international students) for an interdepartmental T32 grant which provides two years of financial support for students working on projects at the intersection of computational, systems, and cognitive neuroscience. 🎉
+{% include publications.md %}
 
-{% include_relative _includes/publications.md %}
+## Posters & Presentations {#posters}
 
-{% include_relative _includes/services.md %}
+<!-- Add poster entries here when titles, coauthors, and conference details are ready. -->
+
+## News {#news}
+
+- **June 2026** — I will present early work on how visual sequence-pattern violations are reflected in neural oscillations at the Neurobiology of Cognition Gordon Research Conference in July.
+- **May 2026** — I was awarded an internally funded position through an interdepartmental T32 grant supporting research at the intersection of computational, systems, and cognitive neuroscience.
