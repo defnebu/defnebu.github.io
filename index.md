@@ -10,11 +10,11 @@ layout: homepage
 
 ## Research Interests {#research-interests}
 
-I am a Ph.D. candidate in systems neuroscience at Brown, advised by Dr. Theresa Desrochers. I am broadly interested in how populations of neurons enable structure learning in the brain. I also work on trying to understand how hemodynamics relate to various neural signals obtained via invasive experiments in the context of complex mental functions in frontal cortex. I hope this work can better bridge findings in systems neuroscience and human cognition. My time growing up in buzzling Istanbul still shapes my thinking about knowledge structures and heuristics for efficient behavior in the mind and brain.
+I am a Ph.D. candidate in systems neuroscience at Brown, advised by Dr. Theresa Desrochers. I am broadly interested in how populations of neurons enable structure learning in the brain. I also work on trying to understand how hemodynamics relate to various neural signals obtained via invasive experiments in the context of complex mental functions in frontal cortex. I hope this work can better bridge findings in systems neuroscience and human cognition.
 
 In previous work, I used human neuroimaging to infer trial-by-trial task structure in frontal cortex and its contributions to flexible behavior.
 
-Before starting doctoral studies I earned my BA in Statistics from The University of Chicago, where I worked with Akram Bakkour on multi-attribute value learning and choice.
+Before starting doctoral studies I earned my BA in Statistics from The University of Chicago, where I worked with Akram Bakkour on multi-attribute value learning and choice. My time growing up in buzzling Istanbul still shapes my thinking about knowledge structures and heuristics for efficient behavior in the mind and brain.
 
 {% include publications.md %}
 
