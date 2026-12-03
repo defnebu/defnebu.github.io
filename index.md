@@ -14,12 +14,14 @@ I am a Ph.D. candidate in systems neuroscience at Brown, advised by Dr. Theresa 
 
 In previous work, I used human neuroimaging to infer trial-by-trial task structure in frontal cortex and its contributions to flexible behavior.
 
-Before starting doctoral studies I earned my BA in Statistics from The University of Chicago, where I worked with Akram Bakkour on multi-attribute value learning and choice. My time growing up in buzzling Istanbul still shapes my thinking about knowledge structures and heuristics for efficient behavior in the mind and brain.
+Before starting doctoral studies I earned my BA in Statistics from The University of Chicago, where I worked with Akram Bakkour on multi-attribute value learning and choice. My time growing up in bustling Istanbul still shapes my thinking about knowledge structures and heuristics for efficient behavior in the mind and brain.
 
 {% include publications.md %}
 
 ## News {#news}
 
-- I will be speaking at the Cognitive Control of Action Workshop in Princeton on work relating neural signals to hemodynamics in monkey frontal cortex.
-- **June 2026** — I presented early work on how visual sequence-pattern violations are reflected in neural oscillations at the Neurobiology of Cognition Gordon Research Conference in July.
-- **May 2026** — I was awarded an internally funded fellowship through an interdepartmental T32 grant supporting research at the intersection of computational, systems, and cognitive neuroscience.
+- **March 2027 (Forthcoming)** I will be speaking at the Cognitive Control of Action Workshop in Princeton on work relating neural signals to hemodynamics in monkey frontal cortex.
+- **July 2026** — I presented early work on how visual sequence-pattern violations are reflected in slow oscillatory field potentials at the Neurobiology of Cognition Gordon Research Conference in July.
+- **May 2026** — I was awarded an internally funded fellowship through an interdepartmental T32 supporting research at the intersection of computational, systems, and cognitive neuroscience. This award will provide full financial support for the next two years :)
+- **March 2025** — Our work looking at how task structure sculpts the geometry of representations in human prefrontal cortex is out!
+- **October 2025** — I am presenting work on how task structure-dependent representational geometry in human prefrontal cortex modulates task performance at the Society for Neuroscience meeting.
