@@ -11,13 +11,11 @@ layout: homepage
 
 ## Research Interests {#research-interests}
 
-I am a Ph.D. candidate in Brown University's Neuroscience Graduate Program, advised by Dr. Theresa Desrochers. My research broadly concerns how neural activity supports cognition and behavior.
-
-One line of my work tests the alignment between measures that reflect or approximate neural activity—including spiking, local field potentials, and cerebral blood volume—in animal models. This work aims to facilitate more productive connections between systems and cognitive neuroscience.
+I am a Ph.D. candidate in systems neuroscience at Brown, advised by Dr. Theresa Desrochers. I am broadly interested in how populations of neurons enable structure learning in the brain. I also work on trying to understand how hemodynamics relate to various neural signals obtained via invasive experiments in the context of complex mental functions in frontal cortex. I hope this work can better bridge findings in systems neuroscience and human cognition.
 
 I also study the representations in fronto-striatal circuits that may support de novo sequence-structure learning in primates, with the goal of identifying which multi-area representations are useful for learning ordinal structure in the environment.
 
-Previously, I worked with Dr. David Badre and Dr. Apoorva Bhandari on how task structure shapes the geometry of neural representations in human frontal cortex using fMRI. I earned a B.A. in Statistics from the University of Chicago, where I worked in Dr. Akram Bakkour's lab on multi-attribute value-based decision-making.
+Previously, I worked with Dr. David Badre and Dr. Apoorva Bhandari on how task structure shapes the geometry of neural representations in human frontal cortex using fMRI. I earned a B.A. in Statistics from the University of Chicago, where I worked in Dr. Akram Bakkour’s lab on multi-attribute value-based decision-making.
 
 {% include publications.md %}
 
