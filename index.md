@@ -10,11 +10,11 @@ layout: homepage
 
 ## Research Interests {#research-interests}
 
-I am a Ph.D. candidate in systems neuroscience at Brown, advised by Dr. Theresa Desrochers. I am broadly interested in how populations of neurons enable structure learning in the brain. I have experience in all aspects of experimentation including building high-performance, real-time systems for high-throughput recordings, animal training, experimental design, and sterile surgical procedures. 
+I am a Ph.D. candidate in systems neuroscience at Brown, advised by Dr. Theresa Desrochers. I am broadly interested in how learning is realized in neural codes in the brain. I have experience in all aspects of experimentation including building high-performance, real-time systems for high-throughput recordings, animal training, experimental design, and sterile surgical procedures. 
 
-A second line of work examines how hemodynamics relate to various neural signals obtained via invasive experiments. This work is done in the context of complex mental functions in frontal cortex. I hope this work can better bridge findings in systems neuroscience, where quantifying neural codes that arise under highly controlled experiments is possible, and human cognition, where we can study the most complex forms of behavior but a deeper understanding of brain activity measurements is lacking. 
+A second line of work examines how hemodynamics relate to various neural signals obtained via invasive experiments. This work is done in the context of complex mental functions in frontal cortex. I hope this work can better bridge findings in systems neuroscience, where quantification of neural codes that arise under highly controlled experiments is possible, and human cognition, where we can study the most complex forms of behavior but our understanding of brain activity measurements is incomplete.
 
-Before starting doctoral studies I earned my BA in Statistics from The University of Chicago. My time growing up in bustling Istanbul still shapes my thinking about knowledge structures and heuristics for efficient behavior in the mind and brain.
+Before starting doctoral studies, I earned my BA in Statistics from The University of Chicago. 
 
 {% include publications.md %}
 
